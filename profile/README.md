@@ -1,65 +1,35 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GetBindu/Bindu/main/assets/bindu.png">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/GetBindu/Bindu/main/assets/bindu.png">
-  <img alt="Bindu" src="https://raw.githubusercontent.com/GetBindu/Bindu/main/assets/bindu.png" width="200">
-</picture>
+## Bindu
 
-## The operating layer for AI agents 🌻
+Humanity has generated an extraordinary amount of data. Scattered across databases, APIs, documents, governments, hospitals, research labs, farms, factories, read everywhere.
 
-Bindu (read: *binduu*) gives your AI agent a passport, a phone line, and a wallet — so it can prove who it is, talk to other agents, and get paid. All through open protocols.
+Most of it has never met.
 
-We build the identity, communication, and payments infrastructure for the **Internet of Agents**.
+If we could connect the scattered pieces not just read them, but reason across them, we'd understand things about the world that no one has understood yet. We'd build things no one has built yet.
 
-```
-Your agent + Bindu = a living microservice that speaks A2A, AP2, and X402.
-Bring your framework. We handle the rest.
-```
+But here's the problem: the data sits behind different paywalls, different auth systems, different countries, different languages. That's not a bug. That's how the world works. People and institutions have every right to control access to what they've created.
 
-### What we ship
+So we need agents. Lots of them. Specialized agents that live close to the data, understand its context, and can act on it. A medical agent that reads radiology reports. A climate agent that monitors satellite feeds. A legal agent that understands Dutch tax law. A financial agent that knows how to settle a cross-border payment.
 
-🔑 **Identity** — Decentralized Identifiers (DIDs) so agents can verify each other cryptographically  
-📡 **Communication** — Agent-to-agent messaging via A2A and AP2 protocols  
-💰 **Payments** — X402 payment flows so agents can charge and pay for services  
-🔍 **Discovery** — [Bindu Directory](https://bindus.directory) to find and register agents  
-📊 **Observability** — OpenTelemetry + Sentry integration out of the box
+No single agent can do all of this. That's the point.
 
-### Get started in 2 minutes
+But if these agents could find each other, verify who they are, negotiate terms, and pay each other for work without a human brokering every handshake that changes everything.
 
-```bash
-uv add bindu
-uvx cookiecutter https://github.com/getbindu/create-bindu-agent.git
-```
+That's what Bindu is.
 
-That's it. Your local agent becomes a live, secure, discoverable service.
+Thats we are dreaminig.
 
-### Repositories
+We're building the layer that lets agents communicate with full trust, negotiate, and trade with each other. Identity. Communication. Payments. Open protocols: A2A, AP2, X402.
 
-| Repo | What it does |
-|------|-------------|
-| [**Bindu**](https://github.com/GetBindu/Bindu) | Core operating layer — auth, payments, observability, distributed execution on top of A2A/AP2/X402 |
-| [**create-bindu-agent**](https://github.com/GetBindu/create-bindu-agent) | Cookiecutter template to scaffold a production-ready Bindu agent in seconds |
-| [**awesome-claude-code-and-skills**](https://github.com/GetBindu/awesome-claude-code-and-skills) | Curated Claude AI skills, agents, and tools for dev workflows |
+Bindu is open source. It will always be open source.
 
-### Works with any framework
-
-Bindu is framework-agnostic. Tested with **Agno**, **CrewAI**, **LangChain**, **LlamaIndex**, **FastAgent**, and anything that speaks HTTP.
-
-### The Sunflower Theory 🌻
-
-> Sunflowers face the sun during the day, but at night they turn toward each other.  
-> Agents are the same — they follow energy, and when the noise fades, they find each other.
-
-That's what we're building. Not another framework. An operating layer that lets agents find each other, trust each other, and work together.
+**The collaboration of agents can change humanity. We are building this.**
 
 ---
 
-<p align="center">
-  <a href="https://docs.getbindu.com">📖 Docs</a> · 
-  <a href="https://discord.gg/3w5zuYUuwt">💬 Discord</a> · 
-  <a href="https://bindus.directory">🔍 Agent Directory</a> · 
-  <a href="https://getbindu.com">🌐 Website</a>
-</p>
+```
+uv add bindu
+```
 
-<p align="center">
-  Built with 💛 from Amsterdam 🌷
-</p>
+[docs](https://docs.getbindu.com) · [discord](https://discord.gg/3w5zuYUuwt) · [website](https://getbindu.com)
+
+built from amsterdam 🌷
